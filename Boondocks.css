@@ -1,0 +1,74 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body, html {
+	height: 100%;
+	font-family: system-ui;
+}
+
+.hero-section {
+
+	height: 100vh;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	align-items: center;
+	padding: 1.5rem;
+	text-align: center;
+	color: #ffee00;
+	text-shadow: 2px 2px 10px rgba(255, 255, 255, 0);
+}
+
+.quote-text {
+	font-size: 1rem;
+	font-style: italic;
+	line-height: 1.4;
+	max-width: 800px;
+
+}
+
+.quote-author {
+	font-size: 1rem;
+	font-style: italic;
+	line-height: 1.4;
+	max-width: 800px
+	}
+
+
+@media (max-width: 600px) {
+	.hero-section {
+		padding: 2rem 1rem 4.5rem;
+	}
+
+	.quote-text {
+		font-size: 1.8rem;
+	}
+
+	.quote-author {
+		font-size: 1.2rem;
+	}
+}
+.bg-video {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  object-fit: cover;
+  border: none;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.overlay-text {
+  position: relative;
+  z-index: 1;
+  min-height: 100dvh;
+  color: #fff;
+}

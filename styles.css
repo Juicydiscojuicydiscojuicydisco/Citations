@@ -1,0 +1,47 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+.hero-section {
+	background-image: url(Most\ Famous\ Military\ Leaders\ of\ All\ Time\ in\ Chronological\ Order.jpeg) ;
+	height: 100vh;
+	background-position: center top;
+	background-repeat: no-repeat;
+	background-size: cover;
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.quote-container {
+	text-align: left;
+	color: #ff0000;
+	max-width: 800px;
+	padding: 20px;
+	text-shadow: 2px 2px 10px rgba(255, 251, 0, 0.85);
+}
+
+.quote-text {
+	font-size: 2.5rem;
+	font-style: italic;
+	line-height: 1.4;
+	margin-bottom: 15px;
+}
+
+.quote-author {
+	font-size: 1.5rem;
+	letter-spacing: 2px;
+	font-weight: bold;
+}
+
+@media (max-width: 600px) {
+	.quote-text {
+		font-size: 1.8rem;
+	}
+
+	.quote-author {
+		font-size: 1.2rem;
+	}
+}

@@ -3,23 +3,55 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Document</title>
+	<title>Tree</title>
     <link rel="stylesheet" href="Style.css">
     <link rel="stylesheet" href="Transitions.css">
 </head>
 <body>
-        <img src="Screenshot 2026-12-22 at 12.00.12.png" alt="">
     <p>-Unknown Source</p>
-<h2>“It is only when a mosquito lands on your testicles that you realize there is always a way to solve problems without using violence.”</h1>
+<p>“It is only when a mosquito lands on your testicles that you realize there is always a way to solve problems without using violence.”</p>
+    <main class="stage">
+        <p>Brute force can backfire when the collateral damage outweighs the annoyance.</p>
+        <button type="button" class="reveal-btn" aria-expanded="false" aria-controls="tree-frame">
+            Real source
+        </button>
+
+        <div id="tree-frame" class="tree-frame" hidden>
+            <img src="Screenshot 2026-12-22 at 12.00.12.png">
+        </div>
+    </main>
 	    <!-- Navigation -->
 <link rel="stylesheet" href="nav.css">
     <nav id="panel">
         <a href="Citations-SunTzu.html">previous</a>
-        <a href="Index.html">Home</a>
+        <a href="index.html">Home</a>
         <a href="Citations-Camus.html">next</a>
     </nav>
     <!-- Navigation -->
-    <p>Brute force can backfire when the collateral damage outweighs the annoyance.</p>
+<script>
+        const revealBtn = document.querySelector('.reveal-btn');
+        const treeFrame = document.getElementById('tree-frame');
+
+        revealBtn.addEventListener('click', () => {
+            const isHidden = treeFrame.hasAttribute('hidden');
+
+            if (isHidden) {
+                treeFrame.removeAttribute('hidden');
+                requestAnimationFrame(() => treeFrame.classList.add('is-visible'));
+                revealBtn.setAttribute('aria-expanded', 'true');
+                revealBtn.textContent = 'Suprised?';
+            } else {
+                treeFrame.classList.remove('is-visible');
+                revealBtn.setAttribute('aria-expanded', 'false');
+                revealBtn.textContent = 'It only works once';
+                treeFrame.addEventListener('transitionend', () => {
+                    if (!treeFrame.classList.contains('is-visible')) {
+                        treeFrame.setAttribute('hidden', '');
+                    }
+                }, { once: true });
+            }
+        });
+    </script>
 
 </body>
 </html>
