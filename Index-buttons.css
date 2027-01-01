@@ -22,7 +22,7 @@ div#panel1{
 	max-width: min-content;
 	position: fixed;
 	left: 1rem;
-	top: 6rem;
+	top:6rem;
 	display: flex;
 }
 div#panel1 a {
@@ -169,4 +169,5 @@ div#panel8 a {
 div#panel8 a:hover{
 	color: rgb(0, 255, 0);
 	background: rgba(251, 251, 0, 0.6);
+	
 }
